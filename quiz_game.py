@@ -9,11 +9,10 @@ questions = {
     "What data type is 'True' in Python?":"bool"
 }
 
-questions_list = list(questions.items())
-random.shuffle(questions_list)
-
 def quiz_game():
     score = 0
+    questions_list = list(questions.items())
+    random.shuffle(questions_list)
     print("Welcome to the ACE QUIZ!")
     time.sleep(1)
     print("You have to provide answers to 5 questions! Let's start!")
